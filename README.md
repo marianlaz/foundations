@@ -54,6 +54,13 @@ Orbes del Akasha: capacidades agénticas con forma, color y esencia.
 - `forjar-orbe`: de "qué querés que exista" a un orbe, con su motor 3D. ▶ [demo](https://marianlaz.github.io/foundations/demos/forjar-orbe/)
 - `buscar-en-el-akasha`, `explicar-akasha`, `derivar-a-una-persona`: las skills del orbe guardián de la memoria (usan el CLI `akasha`). demo: pendiente
 
+### hilo
+Un agente que lee lo que escribís y lo convierte en algo. No adivina: si no está escrito, no existe. Vive en su propio repo, [marianlaz/hilo](https://github.com/marianlaz/hilo).
+- `hilo-bienvenida`: la primera charla, para conocerte y dejar la casa lista. demo: pendiente
+- `hilo-critical-thinking`: piensa y verifica antes de proponer o afirmar. demo: pendiente
+- `hilo-escribir`: textos públicos con recibo, cortos y sin relleno. demo: pendiente
+- `hilo-simple`: cuánto te cuenta de lo que pensó, de 0 a 7. `/hs 3`. demo: pendiente
+
 ## Actualizar
 
 Subimos la `version` del plugin y después `/plugin marketplace update foundations`.
