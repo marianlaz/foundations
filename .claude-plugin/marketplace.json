@@ -40,7 +40,7 @@
         "path": "plugins/hilo"
       },
       "description": "Hilo: un agente que lee lo que escribís y lo convierte en algo. Trae sus skills para pensar, escribir y decir lo justo.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

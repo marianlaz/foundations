@@ -60,6 +60,7 @@ Un agente que lee lo que escribís y lo convierte en algo. No adivina: si no est
 - `hilo-critical-thinking`: piensa y verifica antes de proponer o afirmar. demo: pendiente
 - `hilo-escribir`: textos públicos con recibo, cortos y sin relleno. demo: pendiente
 - `hilo-simple`: cuánto te cuenta de lo que pensó, de 0 a 7. `/hs 3`. demo: pendiente
+- `hilo-mirar`: le pasás un link de un video (Instagram, YouTube, TikTok) y lo mira entero: lo que dice y lo que se ve. demo: pendiente
 
 ## Actualizar
 
